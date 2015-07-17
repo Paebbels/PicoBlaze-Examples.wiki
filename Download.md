@@ -18,9 +18,9 @@
 
 ## Download the Examples as an Archive from GitHub
 
-The latest `master` branch can be downloaded as a [zip-file][download] on the repository's [main page][pb_lib].
+The latest `master` branch can be downloaded as a [zip-file][download] on the repository's [main page][pb_ex].
 
- [pb_lib]: https://github.com/Paebbels/PicoBlaze-Library
+ [pb_ex]: https://github.com/Paebbels/PicoBlaze-Examples
 
 
 ## Downloading the Examples with `git clone`
